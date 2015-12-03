@@ -1,9 +1,10 @@
 먼저 sk_buff에는 아래와 같은 함수가 있다.
-static inline int skb_transport_offset(const struct sk_buff *skb)
 
-1675 {
-1676         return skb_transport_header(skb) - skb->data;
-1677 }
+static inline int skb_transport_offset(const struct sk_buff *skb)
+{
+         return skb_transport_header(skb) - skb->data;
+}
+
 
 즉 skb_transport_header(skb)가 transport에 관한 정보의 시작 포인터를 알려주고
 skb->data는 마지막 포인터를 알려준다.
