@@ -1,5 +1,6 @@
 먼저 sk_buff에는 아래와 같은 함수가 있다.
 static inline int skb_transport_offset(const struct sk_buff *skb)
+
 1675 {
 1676         return skb_transport_header(skb) - skb->data;
 1677 }
